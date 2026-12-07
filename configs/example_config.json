@@ -1,0 +1,6 @@
+{
+  "score_construction": {
+    "input_table": "../data/example.csv",
+    "output_table": "../results/scored.csv"
+  }
+}
